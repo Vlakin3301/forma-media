@@ -1,0 +1,13 @@
+{
+  "videos": [
+    {
+      "version": "1.10.0",
+      "lang": "any",
+      "file": "1.10.0/any.mp4",
+      "poster": "1.10.0/any.jpg",
+      "bytes": 2081534,
+      "sha256": "3cd83c2e07ff73b113456602be52cce32d6af0010876fdb9aab54c4789b67ac9",
+      "seconds": 28
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности / Privacy Policy — Форма (Forma)</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #e8ecf1;
+      --muted: #9aa4b2;
+      --accent: #3b82f6;
+      --border: #262b36;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f9;
+        --card: #ffffff;
+        --text: #111827;
+        --muted: #4b5563;
+        --accent: #2563eb;
+        --border: #e5e7eb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .lang-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: var(--text); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
+    .notice {
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+      margin: 16px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-nav">
+      <a href="#ru">Русский</a>
+      <a href="#en">English</a>
+    </div>
+
+    <!-- RUSSIAN -->
+    <section id="ru" class="card">
+      <h1>Политика конфиденциальности приложения «Форма» (Forma)</h1>
+      <p class="meta">
+        Идентификатор приложения: <strong>com.forma.forma_app</strong><br />
+        Разработчик: <strong>Fitness_Forma</strong><br />
+        Контактный e-mail: <strong>vlakin3301.info@gmail.com</strong><br />
+        Дата последнего обновления: <strong>27 декабря 2026 г.</strong>
+      </p>
+
+      <p>
+        Приложение <strong>«Форма» (Forma)</strong> создано по принципу приоритета конфиденциальности (<em>local-first</em>).
+        Мы не требуем создания учётной записи, не показываем рекламу и не имеем собственных серверов. Разработчик получает от вас только то, что вы сами отправите через форму обратной связи или по электронной почте.
+      </p>
+
+      <h2>1. Какие данные хранятся в приложении</h2>
+      <p>Все данные, которые вы вводите в приложении, хранятся <strong>локально на вашем устройстве</strong>:</p>
+      <ul>
+        <li>параметры профиля (имя, если вы его указали, пол, возраст, рост, вес тела, уровень подготовки) и внешний вид персонажа;</li>
+        <li>дневник тренировок (упражнения, подходы, веса, повторения, заметки, календарь);</li>
+        <li>замеры тела и история прогресса;</li>
+        <li>фото прогресса, если вы их добавите: уменьшенные копии без места съёмки и других метаданных, в папке, которой нет в галерее и в резервных копиях Android;</li>
+        <li>ежедневные отметки самочувствия (физическое и психологическое состояние, заметка);</li>
+        <li>переписка с ИИ-тренером и ваш API-ключ Gemini, если вы пользуетесь функциями ИИ;</li>
+        <li>короткий журнал последних технических ошибок приложения: он никуда не отправляется, его можно посмотреть и очистить в настройках;</li>
+        <li>пользовательские упражнения и настройки приложения (включая локальный хэш PIN-кода, если включена блокировка).</li>
+      </ul>
+      <p>
+        <strong>Резервное копирование Android.</strong> Если на телефоне включено системное резервное копирование, Android может сохранять данные приложений, в том числе данные «Формы», в вашем аккаунте Google. Сохранённый API-ключ Gemini в такие копии не входит (начиная с версии 1.3.0). Этим управляет система, у разработчика нет доступа к таким копиям. Отключить копирование можно в настройках Android.
+      </p>
+
+      <h2>2. Разрешения устройства</h2>
+      <ul>
+        <li><strong>Микрофон (RECORD_AUDIO)</strong> — используется исключительно по вашей инициативе для голосового ввода тренировок и голосовых вопросов ИИ-тренеру. Запись не ведётся в фоновом режиме, временный файл записи удаляется с устройства сразу после её завершения.</li>
+        <li><strong>Биометрия (USE_BIOMETRIC)</strong> — используется только для локальной разблокировки приложения средствами Android. Биометрические данные никогда не считываются, не хранятся и не передаются приложением.</li>
+        <li><strong>Уведомления, фоновый сервис, вибрация и работа при выключенном экране (POST_NOTIFICATIONS, FOREGROUND_SERVICE, FOREGROUND_SERVICE_SPECIAL_USE, VIBRATE, WAKE_LOCK)</strong> — используются для таймера отдыха между подходами, его сигнала и виброотклика.</li>
+        <li><strong>Состояние сети (ACCESS_NETWORK_STATE)</strong> — позволяет узнать, мобильная или платная ли сейчас сеть, чтобы не тратить ваш трафик на видео. Эти сведения никуда не передаются.</li>
+        <li><strong>Интернет (INTERNET)</strong> — не требуется для основной работы дневника. Приложение выходит в сеть для функций ИИ с вашим собственным API-ключом Gemini и за роликом об обновлении на экране «Что нового». Форма обратной связи открывается в браузере, когда вы нажимаете её кнопку.</li>
+      </ul>
+
+      <h2>3. Опциональные сторонние сервисы</h2>
+      <p>Все функции этого раздела необязательны и работают только по вашему действию, кроме проверки, есть ли ролик об обновлении: о ней сказано в конце раздела. Данные передаются по защищённому протоколу HTTPS.</p>
+      <ul>
+        <li>
+          <strong>Google Gemini API (ИИ-тренер, программы тренировок и разбор тренировок из текста или голоса):</strong>
+          включается, только если вы сами добавили собственный API-ключ Gemini в настройках. Запросы идут с вашего устройства напрямую в Google, разработчик их не видит.
+          <ul>
+            <li>ИИ-тренеру передаются: пол, возраст, рост, вес и уровень; сводка и последние тренировки; рекорды и рабочие веса; баланс мышц; последние замеры тела; последние отметки самочувствия вместе с заметками; ваш вопрос текстом или голосом. При продолжении беседы могут передаваться и её последние сообщения. Имя из профиля не передаётся.</li>
+            <li>При составлении программы передаются цель, уровень, число дней, время, выбранные группы мышц и список подходящих упражнений из базы приложения. Имя, замеры, веса и дневник не передаются. Движения, которые вы исключили, остаются на телефоне.</li>
+            <li>При разборе тренировки передаются ваш текст или аудиозапись и список подходящих упражнений, в том числе созданных вами.</li>
+            <li>При проверке подключения и загрузке списка моделей передаётся только ваш API-ключ и служебный запрос без данных дневника.</li>
+          </ul>
+          Беседы с ИИ-тренером Google хранит на своей стороне, чтобы их можно было продолжить: по данным Google, 1 день на бесплатном тарифе и до 55 дней на платном. Для программ, разбора тренировок и проверки подключения приложение просит Google не сохранять запрос.
+          В зависимости от тарифа вашего ключа и страны Google может использовать запросы для улучшения своих продуктов, и их могут просматривать сотрудники-рецензенты. Не пишите ИИ-тренеру то, чем не хотите делиться.
+          Обработка регулируется <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Политикой конфиденциальности Google</a> и <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">условиями Gemini API</a>.
+        </li>
+        <li>
+          <strong>Форма обратной связи (Google Формы):</strong>
+          открывается в браузере, только когда вы нажимаете кнопку обратной связи. Входить в аккаунт Google для этого не нужно.
+          <ul>
+            <li>Приложение заранее вписывает в форму технические сведения: версию и номер сборки «Формы», платформу и версию (сборку) системы, размер экрана, масштаб текста, язык и тему оформления, а при жалобе на ответ ИИ ещё её причину и название модели. Они входят в адрес страницы, поэтому Google получает их уже при открытии формы. Вы видите их в форме и можете изменить или стереть до отправки.</li>
+            <li>Остальное вы заполняете сами: тип обращения и описание (обязательно), раздел приложения, оценку важности и контакт для ответа, например Telegram или e-mail (по желанию).</li>
+            <li>Данные дневника, замеры, самочувствие и API-ключ в форму не передаются.</li>
+            <li>Разработчик получает ответы только после того, как вы нажмёте «Отправить». Он использует их, чтобы исправлять ошибки, улучшать приложение и отвечать вам, если вы оставили контакт. Ответы хранятся в Google Формах, пока нужны для этих целей.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Сохранение дневника в файл:</strong>
+          вы можете сохранить копию дневника (JSON) через системное окно Android в любое место на ваш выбор, в том числе на свой Google Диск. Сама «Форма» в текущей версии ничего на Google Диск не выгружает. API-ключ Gemini в такой файл не входит.
+        </li>
+        <li>
+          <strong>Обмен шаблонами по коду:</strong>
+          код создаётся на вашем устройстве и содержит название шаблона, его цвет, упражнения (в том числе созданные вами), подходы и, если вы это включите, веса. Он попадает к другим людям, только если вы сами его отправите.
+        </li>
+        <li>
+          <strong>Карточки прогресса:</strong>
+          картинка с итогами тренировки, картой мышц или графиком упражнения создаётся на вашем устройстве. Имя, вес тела и обхваты попадают на неё, только если вы их включите. Приложение никуда её не выгружает: она уходит через системное окно «Поделиться» в то приложение, которое выберете вы.
+        </li>
+      </ul>
+
+      <p>
+        <strong>Фото прогресса</strong> не покидают ваше устройство: приложение никуда их не отправляет, в том числе функциям ИИ. Снимок делает приложение камеры вашего телефона, а фото из галереи вы выбираете в системном окне, доступа ко всей галерее у приложения нет. Наружу фото попадают, только если вы сами сохраните их в файл. Такой файл не зашифрован.
+      </p>
+
+      <p>
+        <strong>Ролики об обновлениях (GitHub Pages).</strong> Когда на экране «Что нового» или в истории изменений показана версия с роликом, приложение запрашивает у GitHub описание ролика и его обложку. После обновления этот экран может открыться сам, это отключается в настройках. Сам ролик скачивается, только когда вы нажмёте кнопку. GitHub, как любой сайт, видит при этом ваш IP-адрес и обрабатывает его по <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">своей политике конфиденциальности</a>. Данные дневника, профиля и устройства приложение туда не передаёт, разработчик не получает сведений о том, кто смотрел ролик.
+      </p>
+
+      <h2>4. Реклама и аналитика</h2>
+      <p>
+        Приложение <strong>не содержит рекламы</strong> и не использует сторонние рекламные трекеры или SDK для отслеживания поведения пользователей.
+      </p>
+
+      <h2>5. Отказ от медицинской ответственности</h2>
+      <div class="notice">
+        <p>
+          Приложение «Форма» и встроенный ИИ-тренер предназначены исключительно для ведения дневника силовых тренировок и информационных целей.
+          Они не являются медицинским изделием и не заменяют консультацию врача или сертифицированного специалиста.
+        </p>
+      </div>
+
+      <h2>6. Возрастные ограничения (конфиденциальность детей)</h2>
+      <p>
+        Приложение предназначено для пользователей в возрасте от 18 лет (или от 16 лет с согласия родителей) и не предназначено для детей младше 13 лет. Функции ИИ доступны только с 18 лет: этого требуют условия Gemini API. Мы сознательно не собираем данные детей младше 13 лет.
+      </p>
+
+      <h2>7. Хранение и удаление данных</h2>
+      <p>
+        Вы полностью контролируете свои данные. Вы можете в любой момент удалить отдельные тренировки, очистить данные приложения в настройках Android или удалить приложение с устройства — все локальные данные будут безвозвратно удалены.
+        Файлы, которые вы сохранили вне приложения, и системные копии Android удаляются отдельно, там, где они хранятся.
+      </p>
+      <p>
+        Беседы с ИИ-тренером, которые хранит Google, удаляются по окончании срока хранения; управлять ими можно в Google AI Studio.
+      </p>
+      <p>
+        Чтобы узнать, какие ваши ответы из формы обратной связи хранятся, исправить их или удалить, напишите на e-mail из раздела 8. Форма не требует входа, поэтому укажите примерную дату и содержание обращения, чтобы мы могли его найти.
+      </p>
+
+      <h2>8. Контакты</h2>
+      <p>
+        По вопросам конфиденциальности и работы приложения свяжитесь с разработчиком по адресу:
+        <strong>vlakin3301.info@gmail.com</strong>.
+      </p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="en" class="card">
+      <h1>Privacy Policy — Forma (Форма)</h1>
+      <p class="meta">
+        Application ID: <strong>com.forma.forma_app</strong><br />
+        Developer: <strong>Fitness_Forma</strong><br />
+        Support Email: <strong>vlakin3301.info@gmail.com</strong><br />
+        Last Updated: <strong>December 27, 2026</strong>
+      </p>
+
+      <p>
+        <strong>Forma</strong> is built with a privacy-first, <em>local-first</em> architecture.
+        We do not require account registration, we do not show advertisements, and we do not operate servers of our own. The developer receives only what you choose to send through the feedback form or by e-mail.
+      </p>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>All workout and profile data you enter is stored <strong>locally on your device</strong>:</p>
+      <ul>
+        <li>athlete profile (name, if you enter one, sex, age, height, body weight, experience level) and the look of your character;</li>
+        <li>workout logs (exercises, sets, weights, reps, notes, workout history);</li>
+        <li>body measurements and strength progress analytics;</li>
+        <li>progress photos, if you add any: reduced copies without the place and other metadata, in a folder that is neither in the gallery nor in Android backups;</li>
+        <li>daily wellbeing check-ins (physical and mental state, note);</li>
+        <li>your conversation with the AI Coach and your Gemini API key, if you use the AI features;</li>
+        <li>a short log of the latest technical errors: it is never sent anywhere, and you can view and clear it in the settings;</li>
+        <li>custom exercises and app settings (including a locally stored PIN hash if App Lock is enabled).</li>
+      </ul>
+      <p>
+        <strong>Android backup.</strong> If the system backup is turned on, Android may save app data, including the data of Forma, to your Google account. A saved Gemini API key is left out of these copies (since version 1.3.0). The system controls this, and the developer has no access to such copies. You can turn the backup off in Android Settings.
+      </p>
+
+      <h2>2. Device Permissions</h2>
+      <ul>
+        <li><strong>Microphone (RECORD_AUDIO):</strong> used strictly on demand for voice workout logging and voice questions to the AI Coach. Audio is never recorded in the background, and the temporary recording is deleted from the device as soon as the recording ends.</li>
+        <li><strong>Biometrics (USE_BIOMETRIC):</strong> used solely to unlock the app locally via Android's native biometric prompt. Biometric data is never accessed, stored, or transmitted by Forma.</li>
+        <li><strong>Notifications, foreground service, vibration and work while the screen is off (POST_NOTIFICATIONS, FOREGROUND_SERVICE, FOREGROUND_SERVICE_SPECIAL_USE, VIBRATE, WAKE_LOCK):</strong> used for the rest timer between sets, its alert and haptic feedback.</li>
+        <li><strong>Network state (ACCESS_NETWORK_STATE):</strong> tells whether the current network is mobile or paid, so that videos do not use up your data. This information is not sent anywhere.</li>
+        <li><strong>Internet (INTERNET):</strong> not required for offline workout tracking. The app goes online for the AI features with your own Gemini API key and for the video about an update on the What’s new screen. The feedback form opens in your browser when you tap its button.</li>
+      </ul>
+
+      <h2>3. Optional Third-Party Services</h2>
+      <p>Everything in this section is optional and happens only when you act, except for the check whether an update has a video, described at the end of this section. Data is sent encrypted over HTTPS.</p>
+      <ul>
+        <li>
+          <strong>Google Gemini API (AI Coach, training programmes and workout parsing from text or voice):</strong>
+          enabled only when you add your own Gemini API key in the settings. Requests go from your device straight to Google, and the developer does not see them.
+          <ul>
+            <li>The AI Coach receives: sex, age, height, weight and level; a summary and your recent workouts; records and working weights; muscle balance; recent body measurements; recent wellbeing check-ins with their notes; and your question as text or voice. When a conversation is resumed, its latest messages may be sent too. The name in your profile is not sent.</li>
+            <li>A training programme is requested with your goal, level, number of days, time, the muscle groups you picked and a list of suitable exercises from the catalogue of the app. Your name, measurements, weights and diary are not sent. The movements you leave out stay on the phone.</li>
+            <li>Workout parsing receives your text or audio recording and a list of matching exercises, including those you created.</li>
+            <li>The connection check and the list of models send only your API key and a technical request without diary data.</li>
+          </ul>
+          Google stores AI Coach conversations on its side so that they can be continued: according to Google, for 1 day on the free tier and up to 55 days on the paid tier. For programmes, workout parsing and the connection check the app asks Google not to store the request.
+          Depending on the plan of your key and your country, Google may use requests to improve its products, and human reviewers may read them. Do not tell the AI Coach anything you do not want to share.
+          Processing is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API terms</a>.
+        </li>
+        <li>
+          <strong>Feedback form (Google Forms):</strong>
+          opens in your browser only when you tap the feedback button. You do not need to sign in to a Google account.
+          <ul>
+            <li>The app fills in technical details in advance: the version and build number of Forma, the platform and the system version (build), screen size, text scale, language and theme, and for a report about an AI answer also its reason and the name of the model. They are part of the page address, so Google receives them as soon as the form opens. You see them in the form and can change or erase them before you send it.</li>
+            <li>You fill in the rest yourself: the type of request and the description (required), the section of the app, how serious it is, and a contact for a reply, such as Telegram or e-mail (optional).</li>
+            <li>Diary data, measurements, wellbeing check-ins and the API key are not passed to the form.</li>
+            <li>The developer receives your answers only after you press "Submit", and uses them to fix bugs, improve the app and reply to you if you left a contact. Answers are kept in Google Forms for as long as they are needed for these purposes.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Saving the diary to a file:</strong>
+          you can save a copy of the diary (JSON) through the Android system window to any place you choose, including your own Google Drive. The current version of Forma does not upload anything to Google Drive by itself. The Gemini API key is not part of this file.
+        </li>
+        <li>
+          <strong>Sharing templates by code:</strong>
+          the code is made on your device and holds the name of the template, its colour, exercises (including those you created), sets and, if you turn it on, weights. It reaches other people only if you send it yourself.
+        </li>
+        <li>
+          <strong>Progress cards:</strong>
+          a picture with the result of a workout, the muscle map or the chart of an exercise is made on your device. Your name, body weight and girths are on it only if you turn them on. The app does not upload it: it goes through the system share window to the app that you choose.
+        </li>
+      </ul>
+
+      <p>
+        <strong>Progress photos</strong> never leave your device: the app sends them nowhere, and the AI features do not get them. The camera app of your phone takes the picture, and you choose photos from the gallery in a system window, so the app has no access to the whole gallery. Photos get outside only if you save them to a file yourself. That file is not encrypted.
+      </p>
+
+      <p>
+        <strong>Videos about updates (GitHub Pages).</strong> When the What’s new screen or the change history shows a version that has a video, the app asks GitHub for the description of the video and its cover. This screen may open by itself after an update, and you can turn that off in the settings. The video itself is downloaded only when you tap the button. Like any website, GitHub sees your IP address then and handles it under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">its own privacy statement</a>. The app sends no diary, profile or device data there, and the developer does not learn who watched a video.
+      </p>
+
+      <h2>4. Advertising and Analytics</h2>
+      <p>
+        Forma contains <strong>no advertisements</strong> and includes no third-party ad networks or behavioral tracking SDKs.
+      </p>
+
+      <h2>5. Fitness &amp; Health Disclaimer</h2>
+      <div class="notice">
+        <p>
+          Forma and its optional AI Coach are intended solely for general fitness tracking and informational purposes.
+          They do not provide medical advice, diagnosis, or treatment.
+        </p>
+      </div>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Forma is intended for adults (18+), or from the age of 16 with parental consent, and is not directed to children under the age of 13. The AI features are for people aged 18 and over only, as the Gemini API terms require. We do not knowingly collect personal information from children under 13.
+      </p>
+
+      <h2>7. Data Retention and Deletion</h2>
+      <p>
+        You have full control over your data. You can delete individual entries inside the app, clear app storage in Android Settings, or uninstall the app to permanently remove all local data.
+        Files that you saved outside the app and Android system backups are deleted separately, where they are stored.
+      </p>
+      <p>
+        AI Coach conversations stored by Google are deleted when their retention period ends; you can manage them in Google AI Studio.
+      </p>
+      <p>
+        To find out which of your feedback answers are stored, or to correct or delete them, write to the e-mail address in section 8. The form does not require signing in, so please give the approximate date and the content of your message so that we can find it.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us at:
+        <strong>vlakin3301.info@gmail.com</strong>.
+      </p>
+    </section>
+  </div>
+</body>
+</html>
