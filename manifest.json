@@ -2,12 +2,39 @@
   "videos": [
     {
       "version": "1.10.0",
-      "lang": "any",
-      "file": "1.10.0/any.mp4",
-      "poster": "1.10.0/any.jpg",
-      "bytes": 2081534,
-      "sha256": "3cd83c2e07ff73b113456602be52cce32d6af0010876fdb9aab54c4789b67ac9",
-      "seconds": 28
+      "lang": "ru",
+      "file": "1.10.0/ru.mp4",
+      "poster": "1.10.0/ru.jpg",
+      "bytes": 3516393,
+      "sha256": "a704d8d09fa7d1f87d73005e5d3c4e5aa39d8b6afaaa1b6c4c0764d80cb39235",
+      "seconds": 33
+    },
+    {
+      "version": "1.10.0",
+      "lang": "uk",
+      "file": "1.10.0/uk.mp4",
+      "poster": "1.10.0/uk.jpg",
+      "bytes": 3556184,
+      "sha256": "5278905967fe467681ac27c61ff5382c4fd0e3b217f1e307be87fcc6fe6e9049",
+      "seconds": 33
+    },
+    {
+      "version": "1.10.0",
+      "lang": "de",
+      "file": "1.10.0/de.mp4",
+      "poster": "1.10.0/de.jpg",
+      "bytes": 3573401,
+      "sha256": "d8157ca18ad8a22e0dffc27c68313b507c7f150d51adfdd1d6e874f5a973e7fa",
+      "seconds": 33
+    },
+    {
+      "version": "1.10.0",
+      "lang": "en",
+      "file": "1.10.0/en.mp4",
+      "poster": "1.10.0/en.jpg",
+      "bytes": 3414416,
+      "sha256": "3dd5a4cd7199d97646d6c5610b00c6e946c9dce35a38c1bf4da04212aee09717",
+      "seconds": 33
     }
   ]
 }
